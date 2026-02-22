@@ -1,0 +1,7 @@
+<h1>MARATONA DE APRENDIZAGEM</h1>
+
+<form action='{% url "fase_1"%}' method='POST' >{% csrf_token %}
+FASE:<input type=number name="fase" min='1' max='9'>
+ID:<input type=number name="numero"><input type="checkbox" name="habilitado" value=1>habilitado.<p>
+<input type='submit' value='ENVIAR'>
+</form>

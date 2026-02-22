@@ -1,0 +1,17 @@
+<h1>INSERIR ALUNO</h1>
+
+<form action='{% url "inserir"%}' method='POST' >{% csrf_token %}
+TURMA:<select name=turma>
+<option></option>
+<option>6A</option>
+<option>6B</option>
+<option>7A</option>
+<option>7B</option>
+<option>8A</option>
+<option>8B</option>
+<option>9A</option>
+<option>9B</option>
+</select><p>
+LISTA DE NOMES:<br><textarea style="width:50em; height:40em" name=lista></textarea><p>
+<input type='submit' value='ENVIAR' style="width:50em">
+</form>
